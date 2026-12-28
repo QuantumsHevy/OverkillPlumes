@@ -4,7 +4,7 @@
 
 Switchable configurations for some Kerbal Space Program engines that aim to add stylistic and somewhat hard-sci-fi-accurate exhaust plumes. Mainly just ModuleManager patches and homemade Waterfall templates.
 
-![ISV Harbinger in low orbit of Minmus.](Media/frisbee_close.png)
+![MISV Harbinger in low orbit of Minmus.](Media/frisbee_close.png)
 
 ## Dependencies
 
@@ -38,7 +38,7 @@ Every supported engine gets a plume switcher in their right-click menus to retur
 
 ![The plume switcher for the Heinlein NSWR in the SPH.](Media/heinlein_plume-switch.png)
 
-![IPV New Haven in low orbit of Eve.](Media/heinlein_far.png)
+![MIPV New Haven in low orbit of Eve.](Media/heinlein_far.png)
 
 ## Installation
 
@@ -77,10 +77,10 @@ KerbalSpaceProgram/
 
 ## License
 
+![Not By AI badge](Media/Developed-By-a-Human-Not-By-AI-Badge-white.png)
+
 Copyright © 2026 Quantums Hevy
 
 This work is licensed under the [GNU General Public License v3.0.](./COPYING) (GPL-3.0).
-
-![Not By AI badge](Media/Developed-By-a-Human-Not-By-AI-Badge-white.png)
 
 This project primarily contains configuration files intended for use with other third-party Kerbal Space Program mods. No ownership of those other projects or their assets is claimed by Overkill Plumes, and nothing in this repository alters or supersedes their respective or associated licenses.
